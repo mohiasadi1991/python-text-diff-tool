@@ -1,5 +1,5 @@
 import difflib
-from pathlib import Path
+from pathlib import Pat
 
 
 def read_file(path):
